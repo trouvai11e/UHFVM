@@ -1,0 +1,10 @@
+# MATLAB 编辑器和自动保存文件
+*.asv
+*.m~
+*.autosave
+
+# 手动导出的图窗
+/figures/
+
+# 本地临时文件
+/tmp/
